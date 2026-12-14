@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!README.md"
+    - "!TODO.md"
+  resources:
+    - images/
+
+website:
+  title: "Marc Trussler"
+  description: "Election data scientist. Senior Election Analyst, NBC News Decision Desk. Director of Data Science, Penn Program on Opinion Research and Election Studies."
+  site-url: "https://marctrussler.github.io"
+  favicon: images/favicon.png
+  image: images/social-preview.png
+  open-graph:
+    image: images/social-preview.png
+  twitter-card:
+    image: images/social-preview.png
+    card-style: summary_large_image
+  search: false
+  navbar:
+    title: "marc_trussler"
+    collapse: false
+    left: []
+    right:
+      - text: "about"
+        href: index.qmd
+      - text: "work"
+        href: work/index.qmd
+      - text: "research"
+        href: research/index.qmd
+      - text: "teaching"
+        href: teaching/index.qmd
+      - text: "cv"
+        href: cv/index.qmd
+  page-footer:
+    left: "Philadelphia, PA"
+    right: "updated 2026-12"
+
+format:
+  html:
+    theme: styles/site.scss
+    page-layout: custom
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    link-external-newwindow: false
+    include-in-header: _includes/fonts.html
+    lang: en
+    html-math-method: plain

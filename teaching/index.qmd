@@ -1,0 +1,58 @@
+---
+title: "Teaching"
+description: "Courses Marc Trussler teaches at the University of Pennsylvania."
+---
+
+<h1 class="page-title">Teaching</h1>
+
+[I teach in Penn's Survey Research and Data Analytics minor and the College's Data Science minor.]{.lede}
+
+::: {.section}
+<h2 class="section-label">01 / Courses at Penn</h2>
+
+::: {.rows}
+
+::: {.row-item}
+::: {.row-meta}
+PSCI 3802
+:::
+
+::: {.row-main}
+[Political Polling](PoliPol.html){.row-title}
+
+[How political polls are designed, weighted and interpreted. [TODO: terms taught]{.todo}]{.row-sub}
+
+[[course page](PoliPol.html) [course materials](https://marctrussler.github.io/PoliPol/)]{.row-links}
+:::
+:::
+
+::: {.row-item}
+::: {.row-meta}
+PSCI 1801
+:::
+
+::: {.row-main}
+[Intro to Inferential Statistics](IIS.html){.row-title}
+
+[Probability, sampling, hypothesis testing and regression, taught through simulation rather than math. [TODO: terms taught]{.todo}]{.row-sub}
+
+[[course page](IIS.html) [open textbook](https://marctrussler.github.io/IIS/)]{.row-links}
+:::
+:::
+
+::: {.row-item}
+::: {.row-meta}
+PSCI 1800
+:::
+
+::: {.row-main}
+[Intro to Data Science](IDS.html){.row-title}
+
+[Acquiring, managing, analyzing and visualizing data in R, and writing about results clearly. [TODO: terms taught]{.todo}]{.row-sub}
+
+[[course page](IDS.html) [course materials](https://marctrussler.github.io/IDS/)]{.row-links}
+:::
+:::
+
+:::
+:::

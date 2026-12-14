@@ -1,0 +1,16 @@
+<div class="rows">
+<% for (const item of items) { %>
+<div class="row-item" id="<%= item.id %>" <%= metadataAttrs(item) %>>
+<span class="row-meta"><%= String(item.date).slice(0, 4) %> · <%= item['journal_short'] %></span>
+<div class="row-main">
+<a class="row-title" href="https://doi.org/<%- item.doi %>"><%= item.title %></a>
+<p class="row-sub"><%= item.authors %>. <em><%= item.journal %></em>, <%= String(item.date).slice(0, 4) %>.</p>
+<% if (item.why) { %><p class="row-why"><%= item.why %></p><% } %>
+<p class="row-links"><a href="https://doi.org/<%- item.doi %>">doi:<%= item.doi %></a></p>
+<% if (item.abstract) { %>
+<details class="abstract"><summary>abstract</summary><p><%= item.abstract %></p></details>
+<% } %>
+</div>
+</div>
+<% } %>
+</div>

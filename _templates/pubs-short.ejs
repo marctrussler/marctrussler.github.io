@@ -1,0 +1,8 @@
+<div class="rows">
+<% for (const item of items) { %>
+<div class="row-item" <%= metadataAttrs(item) %>>
+<span class="row-meta"><%= String(item.date).slice(0, 4) %> · <%= item['journal_short'] %></span>
+<div class="row-main"><a class="row-title" href="research/#<%= item.id %>"><%= item.title %></a></div>
+</div>
+<% } %>
+</div>

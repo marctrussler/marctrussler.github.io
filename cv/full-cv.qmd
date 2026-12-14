@@ -1,0 +1,69 @@
+---
+pagetitle: "Academic CV · Marc Trussler"
+format:
+  typst:
+    output-file: trussler-academic-cv.pdf
+    papersize: us-letter
+    margin:
+      x: 0.9in
+      y: 0.8in
+    font-paths: ../fonts
+    include-in-header: _typst-style.typ
+---
+
+<!--
+  Full academic CV (PDF only). Linked in small text from the résumé page.
+  Unlike the website pages, this file is edited by hand: when you add a paper or talk to
+  data/*.yml, add it here too.
+-->
+
+```{=typst}
+#text(font: "IBM Plex Mono", size: 18pt, weight: "medium")[Marc Trussler] \
+#text(size: 11pt)[Curriculum Vitae] \
+#text(size: 9.5pt, fill: rgb("#6B6B66"))[Philadelphia, PA · trussler\@sas.upenn.edu · marctrussler.github.io]
+```
+
+## Positions
+
+- Director of Data Science, Program on Opinion Research and Election Studies, University of Pennsylvania, TODO: start year–present
+- Senior Election Analyst, NBC News Decision Desk, TODO: start year–present
+- Postdoctoral Research Fellow, Washington University in St. Louis, 2019–2020
+
+## Education
+
+- PhD, Political Science, Vanderbilt University, 2019
+- MA, McGill University, 2013
+- BA, McGill University, 2010
+
+## Peer-reviewed publications
+
+- Clinton, Joshua D., John S. Lapinski, and Marc J. Trussler. 2022. "Reluctant Republicans? Partisan Non-Response and the Accuracy of 2020 Presidential Pre-Election Polls." *Public Opinion Quarterly*. doi:10.1093/poq/nfac011
+- Clinton, Joshua D., Jon Cohen, John S. Lapinski, and Marc J. Trussler. 2020. "Partisan Pandemic: How Partisanship and Public Health Concerns Affect Individuals' Social Distancing During COVID-19." *Science Advances*. doi:10.1126/sciadv.abd7204
+- Trussler, Marc J. 2020. "Get Information or Get in Formation? Effects of High Information Environments on the Incumbency Effect and Partisan Voting." *British Journal of Political Science*. doi:10.1017/S0007123419000577
+- Trussler, Marc J. 2020. "The Effects of High Information Environments on Legislative Behavior." *Legislative Studies Quarterly*. doi:10.1111/lsq.12325
+- Clinton, Joshua D., Andrew Engelhardt, and Marc J. Trussler. 2019. "Knock out Blows or the Status Quo? Momentum in the 2016 Primaries." *Journal of Politics*. doi:10.1086/703383
+- Kam, Cindy D., and Marc J. Trussler. 2017. "At the nexus of observational and experimental research: Theory, specification, and analysis of experiments with heterogeneous treatment effects." *Political Behavior*. doi:10.1007/s11109-016-9379-z
+- Trussler, Marc, and Stuart Soroka. 2014. "Consumer Demand for Cynical and Negative News Frames." *International Journal of Press/Politics*. doi:10.1177/1940161214524832
+
+## Work in progress
+
+- "Partisan Nonresponse All the Way Down." With TODO: confirm co-authors.
+
+## Invited talks
+
+- "Partisan Nonresponse All the Way Down." Survey Data Science seminar, University of Michigan, October 7, 2026.
+- TODO: other talks and conference presentations
+
+## Public writing
+
+Election analysis and NBC News Decision Desk Poll write-ups at nbcnews.com, 2024–present. Full list at marctrussler.github.io/research/\#nbc.
+
+## Teaching (University of Pennsylvania)
+
+- PSCI 3802: Political Polling. TODO: terms
+- PSCI 1801: Introduction to Inferential Statistics (author of the open online course textbook). TODO: terms
+- PSCI 1800: Introduction to Data Science. TODO: terms
+
+## Service and other
+
+- TODO: referee work, AAPOR or other professional service, grants, awards

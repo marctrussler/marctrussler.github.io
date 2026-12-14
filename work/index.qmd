@@ -1,0 +1,96 @@
+---
+title: "Work"
+description: "Election-night modeling, polling methodology, and teaching: what Marc Trussler works on and where to see it."
+---
+
+<h1 class="page-title">Work</h1>
+
+[Projects I work on, what each one involves, and where to read more.]{.lede}
+
+::: {.section}
+<h2 class="section-label">01 / Projects</h2>
+
+::: {.rows}
+
+::: {.row-item .work-item #nbc-decision-desk}
+::: {.row-meta}
+NBC News
+:::
+
+::: {.row-main}
+### NBC News Decision Desk
+
+<p><span class="label">Problem</span>On election night the network has to call races accurately, often before every vote has been counted.</p>
+
+<p><span class="label">What I do</span>I build election outcome models and help call races on election night. I also consult on survey methodology for NBC News polling, co-write the NBC News Decision Desk Poll powered by SurveyMonkey, and write public explainers on polling uncertainty, primary polling misses, when race results will be known, and ranked-choice tabulation.</p>
+
+[Read the public analysis →](../research/#nbc){.row-links}
+:::
+:::
+
+::: {.row-item .work-item #partisan-nonresponse}
+::: {.row-meta}
+2022 · POQ
+:::
+
+::: {.row-main}
+### Partisan nonresponse and the 2020 polling miss
+
+<p><span class="label">Problem</span>Pre-election polls in 2020 overstated support for Democrats. Was the cause who chose to answer?</p>
+
+<p><span class="label">What I did</span>With Josh Clinton and John Lapinski, I used the voter-file samples and call records from National Exit Poll pre-election phone polls in 12 states, which let us compare people who answered with people who did not. Democrats were 3 to 6 points more likely to cooperate than Republicans and independents. Correcting for that reduced error on the margin by about 4 points, but sizable errors remained in key swing states. I presented follow-up work, "Partisan Nonresponse All the Way Down," at the University of Michigan Survey Data Science seminar in October 2026.</p>
+
+[Paper (doi:10.1093/poq/nfac011) →](https://doi.org/10.1093/poq/nfac011){.row-links}
+:::
+:::
+
+::: {.row-item .work-item #iis-textbook}
+::: {.row-meta}
+Textbook
+:::
+
+::: {.row-main}
+### Introduction to Inferential Statistics
+
+<p><span class="label">Problem</span>Students need to understand sampling, uncertainty and regression before they can trust any poll or model, and most courses teach this through heavy math.</p>
+
+<p><span class="label">What I did</span>I wrote a free online textbook for PSCI 1801 that teaches probability, sampling, hypothesis testing and regression through simulation and intuition, in R.</p>
+
+[Read the textbook →](https://marctrussler.github.io/IIS/){.row-links}
+:::
+:::
+
+::: {.row-item .work-item #political-polling}
+::: {.row-meta}
+Course
+:::
+
+::: {.row-main}
+### PSCI 3802: Political Polling
+
+<p><span class="label">Problem</span>Reading a poll well means knowing how it was built.</p>
+
+<p><span class="label">What I do</span>I teach a Penn course on how political polls are designed, fielded, weighted and interpreted.</p>
+
+[Course page →](../teaching/PoliPol.html){.row-links}
+:::
+:::
+
+::: {.row-item .work-item #partisan-pandemic}
+::: {.row-meta}
+2020 · Sci Adv
+:::
+
+::: {.row-main}
+### Partisanship and COVID-19 social distancing
+
+<p><span class="label">Problem</span>During the pandemic, did people stay home because of health concerns or because of politics?</p>
+
+<p><span class="label">What I did</span>We analyzed just over 1.1 million survey responses collected daily from April to September 2020. Partisanship explained social distancing better than public health concerns did, and its effect grew over time, especially among Republicans.</p>
+
+[Paper (doi:10.1126/sciadv.abd7204) →](https://doi.org/10.1126/sciadv.abd7204){.row-links}
+:::
+:::
+
+:::
+:::

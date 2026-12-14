@@ -1,0 +1,105 @@
+---
+title: "Marc Trussler"
+pagetitle: "Marc Trussler · Election Data Scientist"
+description: "Senior Election Analyst on the NBC News Decision Desk and Director of Data Science at Penn's Program on Opinion Research and Election Studies."
+aliases:
+  - /about/index.html
+  - /about.html
+listing:
+  - id: recent-analysis
+    contents: data/nbc-articles.yml
+    template: _templates/articles-short.ejs
+    include:
+      featured: true
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+    max-items: 4
+  - id: selected-research
+    contents: data/publications.yml
+    template: _templates/pubs-short.ejs
+    include:
+      featured: true
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+---
+
+::: {.hero}
+::: {.hero-text}
+<h1>Election Data Scientist</h1>
+
+[I'm the **Senior Election Analyst on the NBC News Decision Desk**, where I build election outcome models, call races on election night, and co-write the NBC News Decision Desk Poll. I'm also the **Director of Data Science at Penn's Program on Opinion Research and Election Studies**, where I teach polling and data science and research why polls miss.]{.lede}
+
+::: {.hero-links}
+[resume.pdf](cv/trussler-resume.pdf)
+[trussler@sas.upenn.edu](mailto:trussler@sas.upenn.edu)
+[google scholar](https://scholar.google.com/citations?user=drDkXfYAAAAJ)
+:::
+:::
+
+::: {.hero-photo}
+![](images/headshot.jpg){fig-alt="Marc Trussler, standing in front of the Philadelphia skyline"}
+:::
+:::
+
+::: {.section}
+<h2 class="section-label">01 / What I do</h2>
+
+::: {.three-up}
+::: {}
+### Polling & survey methods
+Weighting, nonresponse and poll design. Survey methodology consulting for NBC News, and research on why polls miss.
+:::
+
+::: {}
+### Election night
+Outcome models and race calls on the NBC News Decision Desk.
+:::
+
+::: {}
+### Research & teaching
+Published in *POQ*, *Science Advances*, *JOP* and elsewhere. Polling and data science courses at Penn.
+:::
+:::
+
+[More on my work →](work/){.section-more}
+:::
+
+::: {.section}
+::: {.section-head}
+<h2 class="section-label">02 / Recent analysis, NBC News</h2>
+[all →](research/#nbc){.section-more}
+:::
+
+::: {#recent-analysis}
+:::
+:::
+
+::: {.section}
+::: {.section-head}
+<h2 class="section-label">03 / Selected research</h2>
+[all →](research/){.section-more}
+:::
+
+::: {#selected-research}
+:::
+:::
+
+::: {.section}
+<h2 class="section-label">04 / About</h2>
+
+::: {.rule}
+:::
+
+I work on polls and elections: how surveys are designed and weighted, why they miss, and how to call races before every vote is counted. At NBC News I build election models and write about polling and elections for a national audience. At Penn I teach data science, statistics and political polling, and I wrote an open online textbook for the inferential statistics course. I have a PhD in political science from Vanderbilt (2019) and was a postdoctoral fellow at Washington University in St. Louis.
+
+[Research in *POQ*, *Science Advances*, *JOP*, *BJPolS*, *LSQ*, *Political Behavior* and *IJPP*.]{.muted}
+:::
+
+::: {.section #contact}
+<h2 class="section-label">05 / Contact</h2>
+
+::: {.rule}
+:::
+
+Email [trussler@sas.upenn.edu](mailto:trussler@sas.upenn.edu). [TODO: other contact links, e.g. LinkedIn / Bluesky / X]{.todo}
+:::

@@ -1,0 +1,11 @@
+<div class="rows">
+<% for (const item of items) { %>
+<div class="row-item" <%= metadataAttrs(item) %>>
+<span class="row-meta"><%= item.date %></span>
+<div class="row-main">
+<span class="row-title"><%= item.title %></span>
+<p class="row-sub"><%= item.kind %>, <%= item.venue %></p>
+</div>
+</div>
+<% } %>
+</div>

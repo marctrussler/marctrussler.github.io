@@ -1,0 +1,84 @@
+---
+pagetitle: "Résumé · Marc Trussler"
+description: "Résumé of Marc Trussler, survey methodologist and election analyst."
+aliases:
+  - /resume.html
+  - /resume/index.html
+format:
+  html: default
+  typst:
+    output-file: trussler-resume.pdf
+    papersize: us-letter
+    margin:
+      x: 0.8in
+      y: 0.7in
+    font-paths: ../fonts
+    include-in-header: _typst-style.typ
+---
+
+<!--
+  This one file builds both the /cv/ web page and cv/trussler-resume.pdf.
+  Text inside ::: {.content-visible when-format="html"} only appears on the web page;
+  text inside ::: {.content-visible when-format="typst"} only appears in the PDF.
+-->
+
+::: {.content-visible when-format="html"}
+::: {.resume}
+<h1 class="page-title">Résumé</h1>
+
+[[download pdf](trussler-resume.pdf) [full academic cv (pdf)](trussler-academic-cv.pdf)]{.row-links}
+:::
+:::
+
+::: {.content-visible when-format="typst"}
+```{=typst}
+#text(font: "IBM Plex Mono", size: 18pt, weight: "medium")[Marc Trussler] \
+#text(size: 11pt)[Survey Methodologist · Election Analyst] \
+#text(size: 9.5pt, fill: rgb("#6B6B66"))[Philadelphia, PA · trussler\@sas.upenn.edu · marctrussler.github.io]
+```
+:::
+
+::: {.resume}
+
+## Summary
+
+Survey methodologist and election analyst working across the full polling pipeline: design, weighting, analysis, and explaining results to a national audience. Senior Election Analyst on the NBC News Decision Desk, building election models, helping call races, and co-writing the NBC News Decision Desk Poll. Director of Data Science at Penn's Program on Opinion Research and Election Studies. Research on partisan nonresponse addresses one of the central accuracy problems in modern polling.
+
+## Experience
+
+[**Senior Election Analyst, NBC News Decision Desk**]{.job} [[TODO: start year]{.todo}–present]{.when}
+
+- Build election outcome models and help call races on election night ([TODO: which cycles]{.todo}).
+- Co-author analysis of the NBC News Decision Desk Poll powered by SurveyMonkey: national online polls of 20,000–30,000+ adults per wave, with published write-ups on presidential approval, the economy, health care, foreign policy and Gen Z.
+- Consult on survey methodology for NBC News polling.
+- Write public explainers on polling uncertainty and turnout, primary polling misses, ballot-counting timelines, and ranked-choice tabulation.
+- Analyzed voter-file registration trends in seven battleground states for 2026 coverage, and contributed to NBC News polling averages.
+
+[**Director of Data Science, Program on Opinion Research and Election Studies (PORES), University of Pennsylvania**]{.job} [[TODO: start year]{.todo}–present]{.when}
+
+- [TODO: 2–3 bullets on PORES work]{.todo}
+- Teach Political Polling, Intro to Data Science and Intro to Inferential Statistics in Penn's Survey Research & Data Analytics minor.
+- Wrote an open online statistics textbook for the inferential statistics course.
+
+[**Postdoctoral Research Fellow, Washington University in St. Louis**]{.job} [2019–2020]{.when}
+
+## Selected research & talks
+
+- "Partisan Nonresponse All the Way Down" (with [TODO: confirm co-authors — Josh Clinton and John Lapinski?]{.todo}). About 2 million online survey responses across three election cycles and a five-firm survey experiment show that partisan nonresponse operates within demographic cells, so demographic weighting cannot remove it. Invited talk, University of Michigan Survey Data Science seminar, Oct. 2026. Paper in progress.
+- "Reluctant Republicans? Partisan Non-Response and the Accuracy of 2020 Presidential Pre-Election Polls." *Public Opinion Quarterly*, 2022.
+- Other peer-reviewed work in *Science Advances*, *Journal of Politics*, *British Journal of Political Science*, *Political Behavior* and others. [Full academic CV](trussler-academic-cv.pdf).
+- [TODO: other invited talks, AAPOR presentations]{.todo}
+
+## Skills
+
+- **Survey methods:** questionnaire and sample design, weighting and nonresponse adjustment, likely voter modelling, poll aggregation, voter-file analysis
+- **Election analytics:** real-time outcome modelling, race calls, vote-count projection
+- **Statistics:** causal inference (DiD/TWFE, experiments, heterogeneous treatment effects), forecasting
+- **Tools:** R (tidyverse; advanced), AI-assisted coding and analysis workflows (Claude)
+- **Communication:** national media writing, teaching, briefing non-technical audiences
+
+## Education
+
+PhD, Political Science, Vanderbilt University (2019) · MA, McGill University (2013) · BA, McGill University (2010)
+
+:::

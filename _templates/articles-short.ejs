@@ -1,0 +1,8 @@
+<div class="rows">
+<% for (const item of items) { %>
+<div class="row-item" <%= metadataAttrs(item) %>>
+<span class="row-meta"><% if (item.approx) { %><%= String(item.date).slice(0, 7) %>&nbsp;~<% } else { %><%= item.date %><% } %></span>
+<div class="row-main"><a class="row-title" href="<%- item.url %>"><%= item.title %></a></div>
+</div>
+<% } %>
+</div>

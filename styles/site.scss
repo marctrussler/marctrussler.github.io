@@ -1,0 +1,187 @@
+/*-- scss:defaults --*/
+// Palette (from the design brief)
+$paper:     #FBFBF9;
+$ink:       #1A1A1A;
+$muted:     #6B6B66;
+$hairline:  #D4D4CF;
+$link:      #1F5F8B;
+$link-hover:#123E5C;
+
+$mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $link;
+$font-family-sans-serif: $sans;
+$font-family-monospace: $mono;
+$font-size-root: 16px;
+$line-height-base: 1.6;
+$headings-font-weight: 600;
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$enable-shadows: false;
+$enable-gradients: false;
+$box-shadow: none;
+$navbar-bg: $paper;
+$navbar-fg: $ink;
+$navbar-hl: $ink;
+$footer-bg: $paper;
+$footer-fg: $muted;
+$code-color: $ink;
+
+/*-- scss:rules --*/
+:root { --page-max: 980px; }
+
+body { background: $paper; color: $ink; font-family: $sans; }
+
+a { color: $link; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover, a:focus { color: $link-hover; }
+:focus-visible { outline: 2px solid $link; outline-offset: 2px; }
+
+.mono { font-family: $mono; }
+.muted { color: $muted; }
+.todo { font-family: $mono; font-size: .85em; background: #FFF4C2; color: $ink; padding: 0 .3em; }
+
+/* ---------- header ---------- */
+#quarto-header { background: $paper; position: static; }
+#quarto-header .navbar {
+  background: $paper !important; box-shadow: none !important; border: 0;
+  padding: 0 32px; 
+}
+#quarto-header .navbar > .navbar-container,
+#quarto-header .navbar .navbar-container {
+  max-width: var(--page-max); margin: 0 auto; padding: 28px 0 18px;
+  border-bottom: 2px solid $ink;
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px;
+}
+#quarto-header .navbar-brand-container { margin: 0; }
+#quarto-header .navbar-title, #quarto-header .navbar-brand {
+  font-family: $mono; font-weight: 600; font-size: 16px; color: $ink !important; padding: 0; margin: 0;
+}
+#quarto-header .navbar-collapse { flex-grow: 0; }
+#quarto-header .navbar-nav { flex-direction: row; flex-wrap: wrap; gap: 4px 24px; }
+#quarto-header .navbar-nav .nav-link {
+  font-family: $mono; font-size: 14px; color: $ink !important; padding: 0 !important;
+  text-decoration: none;
+}
+#quarto-header .navbar-nav .nav-link:hover { text-decoration: underline; }
+#quarto-header .navbar-nav .nav-link.active { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+#quarto-header .navbar-toggler, #quarto-search { display: none !important; }
+
+/* ---------- page body ---------- */
+body.nav-fixed { padding-top: 0 !important; }
+#quarto-header { position: static !important; transform: none !important; }
+#quarto-content {
+  display: block; max-width: calc(var(--page-max) + 64px); margin: 0 auto; padding: 0 32px;
+}
+.rule + p { margin-top: 14px; }
+
+h1, h2, h3 { color: $ink; }
+.page-title, .quarto-title h1.title {
+  font-family: $mono; font-weight: 500; font-size: 40px; letter-spacing: -0.02em; margin: 56px 0 12px;
+}
+.lede { font-size: 18px; line-height: 1.65; color: #333; max-width: 680px; margin: 0 0 8px; }
+p, li { font-size: 16px; }
+
+/* section label: "01 / What I do" */
+.section { padding: 44px 0 8px; }
+.section-head {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px;
+  margin-bottom: 0;
+}
+.section-label, h2.section-label {
+  font-family: $mono; font-weight: 500; font-size: 14px; letter-spacing: .08em; text-transform: uppercase;
+  color: $muted; margin: 0 0 16px; border: 0; padding: 0;
+}
+.section-more { font-family: $mono; font-size: 13px; }
+.rule { border-top: 1px solid $ink; }
+
+/* ---------- hero ---------- */
+.hero { display: flex; flex-wrap: wrap; gap: 40px; padding: 64px 0 56px; border-bottom: 1px solid $hairline; }
+.hero-text { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+.hero h1 { margin: 0; font-family: $mono; font-weight: 500; font-size: 52px; line-height: 1.05; letter-spacing: -0.02em; }
+.hero p { margin: 0; }
+.hero .lede strong { font-weight: 600; color: $ink; }
+.hero-links { font-family: $mono; font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.hero-photo { flex: 1 1 200px; display: flex; align-items: flex-start; }
+.hero-photo img { width: 200px; height: 240px; object-fit: cover; border: 1px solid $hairline; display: block; }
+
+/* ---------- three-up "what I do" ---------- */
+.three-up { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); border-top: 1px solid $ink; }
+.three-up > div { padding: 20px 24px 24px 0; }
+.three-up h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
+.three-up p { margin: 0; font-size: 15px; line-height: 1.6; color: #444; }
+
+/* ---------- row lists (writing, publications, talks) ---------- */
+.rows { border-top: 1px solid $ink; margin-bottom: 8px; }
+.row-item {
+  display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid $hairline;
+}
+.row-meta { flex: 0 0 132px; font-family: $mono; font-size: 14px; color: $muted; line-height: 1.6; }
+.row-main { flex: 999 1 420px; min-width: 0; }
+.row-title { color: $ink; font-size: 16px; }
+a.row-title { color: $ink; }
+a.row-title:hover { color: $link; }
+.row-sub { font-size: 14px; color: $muted; margin: 4px 0 0; }
+.row-why { font-size: 15px; color: #333; margin: 6px 0 0; }
+.row-links { font-family: $mono; font-size: 13px; margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+details.abstract { margin: 6px 0 0; font-size: 14px; color: #333; }
+details.abstract summary { font-family: $mono; font-size: 13px; color: $link; cursor: pointer; list-style: none; }
+details.abstract summary::-webkit-details-marker { display: none; }
+details.abstract summary::before { content: "+ "; }
+details.abstract[open] summary::before { content: "− "; }
+details.abstract p { margin: 8px 0 4px; font-size: 14px; }
+
+h3.group-label { font-family: $mono; font-size: 13px; font-weight: 500; color: $ink; margin: 28px 0 10px; text-transform: none; letter-spacing: 0; }
+
+/* ---------- work items ---------- */
+.work-item .row-meta { flex-basis: 132px; }
+.work-item h3 { font-size: 17px; margin: 0 0 6px; font-weight: 600; }
+.work-item p { margin: 0 0 6px; font-size: 15px; }
+.work-item .label { font-family: $mono; font-size: 12px; color: $muted; text-transform: uppercase; letter-spacing: .06em; margin-right: 6px; }
+
+/* jump links at top of long pages */
+.jump { font-family: $mono; font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0 0 8px; }
+
+/* ---------- résumé ---------- */
+.resume h2 { font-family: $mono; font-weight: 500; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: $muted; border-top: 1px solid $ink; border-bottom: 0; padding-top: 14px; margin: 36px 0 14px; }
+.resume h3 { font-size: 17px; margin: 18px 0 4px; }
+.resume .when { font-family: $mono; font-size: 14px; color: $muted; font-weight: 400; }
+.resume ul { padding-left: 1.1em; }
+.resume li { margin-bottom: 4px; }
+.small-link { font-family: $mono; font-size: 13px; }
+
+/* ---------- footer ---------- */
+.nav-footer {
+  max-width: var(--page-max); margin: 56px auto 0; padding: 20px 0 40px;
+  border-top: 2px solid $ink; background: $paper;
+  font-family: $mono; font-size: 13px; color: $muted;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; min-height: 0;
+}
+footer.footer { background: $paper; border: 0; padding: 0 32px; }
+.nav-footer-left, .nav-footer-right, .nav-footer-center { flex: 0 1 auto; text-align: left; }
+.nav-footer p { margin: 0; font-size: 13px; }
+
+/* aliases/redirect pages and Quarto chrome we don't want */
+.quarto-title-block, #title-block-header { display: none; }
+
+@media (max-width: 640px) {
+  #quarto-header .navbar { padding: 0 20px; }
+  #quarto-content { padding: 0 20px; }
+  footer.footer { padding: 0 20px; }
+  .hero { padding: 40px 0 40px; gap: 28px; }
+  .hero h1 { font-size: 38px; }
+  .row-meta { flex-basis: 100%; }
+}
+
+span.row-sub, span.row-why { display: block; }
+span.row-links { display: flex; }
+.row-title { display: inline; }
+div.row-meta p { margin: 0; font-size: 14px; }
+#quarto-header .navbar-nav { padding-left: 0; margin: 0; }
+#quarto-header .navbar-collapse { display: flex !important; }
+@media (max-width: 640px) { .three-up > div { padding: 12px 0 8px; } }
+.resume .job { font-size: 17px; }
+.resume p:has(.job) { margin: 20px 0 6px; }

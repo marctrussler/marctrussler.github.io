@@ -1,0 +1,107 @@
+---
+title: "Research"
+description: "Peer-reviewed research, talks, and public analysis at NBC News by Marc Trussler."
+aliases:
+  - /publications/index.html
+  - /publication/POQ2022.html
+  - /publication/Science2020.html
+  - /publication/JOP2019.html
+  - /publication/BJPOLS2020.html
+  - /publication/LSQ2020.html
+  - /publication/IJPP2014.html
+  - /publication/PolB2017.html
+  - /year-archive/index.html
+listing:
+  - id: pubs-polling
+    contents: ../data/publications.yml
+    template: ../_templates/pubs.ejs
+    include:
+      theme: polling
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+  - id: pubs-media
+    contents: ../data/publications.yml
+    template: ../_templates/pubs.ejs
+    include:
+      theme: elections-media
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+  - id: pubs-methods
+    contents: ../data/publications.yml
+    template: ../_templates/pubs.ejs
+    include:
+      theme: methods
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+  - id: talks-list
+    contents: ../data/talks.yml
+    template: ../_templates/talks.ejs
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+  - id: nbc-analysis
+    contents: ../data/nbc-articles.yml
+    template: ../_templates/articles.ejs
+    include:
+      type: analysis
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+  - id: nbc-poll
+    contents: ../data/nbc-articles.yml
+    template: ../_templates/articles.ejs
+    include:
+      type: poll
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+---
+
+<h1 class="page-title">Research</h1>
+
+[I study polling accuracy and partisan nonresponse, how the media environment shapes voting, and public opinion. Each paper has a short note on why it matters for people who run polls.]{.lede}
+
+::: {.jump}
+[publications](#publications) [talks](#talks) [public analysis at NBC News](#nbc) [google scholar](https://scholar.google.com/citations?user=drDkXfYAAAAJ)
+:::
+
+::: {.section #publications}
+<h2 class="section-label">01 / Peer-reviewed publications</h2>
+
+<h3 class="group-label">Polling & public opinion</h3>
+
+::: {#pubs-polling}
+:::
+
+<h3 class="group-label">Elections & media</h3>
+
+::: {#pubs-media}
+:::
+
+<h3 class="group-label">Methods</h3>
+
+::: {#pubs-methods}
+:::
+:::
+
+::: {.section #talks}
+<h2 class="section-label">02 / Talks</h2>
+
+::: {#talks-list}
+:::
+
+[TODO: add more talks (AAPOR, invited talks)]{.todo}
+:::
+
+::: {.section #nbc}
+<h2 class="section-label">03 / Public analysis at NBC News</h2>
+
+<h3 class="group-label">Election analysis & polling methods</h3>
+
+::: {#nbc-analysis}
+:::
+
+<h3 class="group-label">NBC News Decision Desk Poll write-ups</h3>
+
+::: {#nbc-poll}
+:::
+
+[Dates marked ~ are approximate (month only).]{.muted style="font-size:13px"}
+:::

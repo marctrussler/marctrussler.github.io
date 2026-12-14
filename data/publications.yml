@@ -1,0 +1,88 @@
+# Peer-reviewed publications. The Research page and the home page are built from this file.
+# To add a paper, copy one block and edit it. Fields:
+#   id        short unique id (also used for old /publication/<id> redirects)
+#   theme     one of: polling | elections-media | methods   (controls which group it appears in)
+#   featured  true to show it in "Selected research" on the home page
+#   date      YYYY-01-01 is fine; only the year is shown
+#   why       1-2 plain-English sentences for people who run polls
+#   abstract  shown behind a "+ abstract" toggle
+
+- id: POQ2022
+  title: "Reluctant Republicans? Partisan Non-Response and the Accuracy of 2020 Presidential Pre-Election Polls"
+  authors: "Joshua D. Clinton, John S. Lapinski, and Marc J. Trussler"
+  journal: "Public Opinion Quarterly"
+  journal_short: "POQ"
+  date: 2022-01-01
+  doi: "10.1093/poq/nfac011"
+  theme: polling
+  featured: true
+  why: "Shows that Democrats were more willing than Republicans and independents to take part in 2020 pre-election phone polls, and that this was a major source of the polling miss. Weighting on party closes some of the gap but not all of it, which matters for anyone adjusting for nonresponse."
+  abstract: "Using the registration-based samples and disposition codes of state-level pre-election telephone polls conducted by the National Election Pool as part of the National Exit Poll in 12 states, we test whether likely Democrats were more likely to cooperate with the National Exit Poll than likely Republicans and independents. Using information about both respondents and nonrespondents, we find that Democrats are more likely to cooperate with telephone interviewers than Republicans and independents by 3 and 6 percentage points, respectively, even after controlling for individual and geographic features plausibly related to nonresponse (e.g., age, gender, race, urban/rural, community support for President Trump, and effects of COVID-19). Equalizing the partisan cooperation rate when post-stratifying to account for the partisan differences in cooperation decreases the average polling error on the margin of victory by 4 percentage points in the polls we examine, but sizable errors remain in critical swing states because of within-party differences in who responds and/or errors in the available partisanship measures in the voter file."
+
+- id: Science2020
+  title: "Partisan Pandemic: How Partisanship and Public Health Concerns Affect Individuals' Social Distancing During COVID-19"
+  authors: "Joshua D. Clinton, Jon Cohen, John S. Lapinski, and Marc J. Trussler"
+  journal: "Science Advances"
+  journal_short: "Sci Adv"
+  date: 2020-01-01
+  doi: "10.1126/sciadv.abd7204"
+  theme: polling
+  featured: true
+  why: "Uses more than 1.1 million daily survey responses to track behavior during the pandemic. Partisanship predicted whether people stayed home better than their health concerns did, and the gap grew over time."
+  abstract: "Rampant partisanship in the United States may be the largest obstacle to the reduced social mobility most experts see as critical to limiting the spread of the COVID-19 pandemic. Analyzing a total of just over 1.1 million responses collected daily between 4 April and 10 September reveals not only that partisanship is more important than public health concerns for explaining individuals' willingness to stay at home and reduce social mobility but also that the effect of partisanship has grown over time—especially among Republicans. All else equal, the relative importance of partisanship for the increasing (un)willingness of Republicans to stay at home highlights the challenge that politics poses for public health."
+
+- id: JOP2019
+  title: "Knock out Blows or the Status Quo? Momentum in the 2016 Primaries"
+  authors: "Joshua D. Clinton, Andrew Engelhardt, and Marc J. Trussler"
+  journal: "Journal of Politics"
+  journal_short: "JOP"
+  date: 2019-01-01
+  doi: "10.1086/703383"
+  theme: polling
+  featured: true
+  why: "A rolling cross-section of more than 325,000 interviews finds little evidence that primary wins shift voter preferences more than ordinary news days do. Treat claims of post-primary \"momentum\" in the polls with caution."
+  abstract: "Notions of momentum loom large in accounts of presidential primaries despite imprecision about its meaning and measurement. Defining momentum as the impact election outcomes have on candidate support above and beyond existing trends and leveraging a rolling cross section of more than 325,000 interviews to examine daily changes in candidate support in the 2016 nomination contests reveal scant evidence that primary election outcomes uniquely affect respondents' preferences over the competing candidates. Preferences sometimes respond to election outcomes, but the estimated effects are indistinguishable from effects occurring on nonelection days. There is also no evidence that those who should be most receptive to new information are more affected by election outcomes. As a result, our investigation strongly suggests that election outcomes are not uniquely important for affecting opinions and shaping the outcome of nomination contests."
+
+- id: BJPOLS2020
+  title: "Get Information or Get in Formation? Effects of High Information Environments on the Incumbency Effect and Partisan Voting"
+  authors: "Marc J. Trussler"
+  journal: "British Journal of Political Science"
+  journal_short: "BJPolS"
+  date: 2020-01-01
+  doi: "10.1017/S0007123419000577"
+  theme: elections-media
+  why: "As broadband spread, voters split their tickets less and the incumbency advantage shrank. Useful context for why candidate-specific effects are smaller in today's House races."
+  abstract: "How does the changing information environment affect the degree to which voters make independent decisions for different offices on their ballots? Leveraging the gradual roll-out of broadband internet across the United States and across congressional districts, this study uses within-district variation over four election cycles to examine the effects of internet access on voting behavior in US legislative elections. The results show that the expansion of broadband resulted in less split-ticket voting and a lower incumbency advantage because voters exposed to increased high-speed internet voted in a more partisan fashion. Consistent with work demonstrating the effect of the internet on local news consumption, the results suggest that the change in the information environment resulting from enhanced internet access led voters to prioritize national considerations over local considerations. This has important consequences for not only how voters act, but the resulting incentives that elected officials confront."
+
+- id: LSQ2020
+  title: "The Effects of High Information Environments on Legislative Behavior"
+  authors: "Marc J. Trussler"
+  journal: "Legislative Studies Quarterly"
+  journal_short: "LSQ"
+  date: 2020-01-01
+  doi: "10.1111/lsq.12325"
+  theme: elections-media
+  why: "Legislators whose districts became more connected to broadband after redistricting voted more in line with their party and the president. Part of the explanation for why US politics has become more nationalized."
+  abstract: "I show in this article how changes in the information environment have contributed to the nationalization of legislative behavior. Access to technologies like broadband have eroded local news media resources and led to a more partisan electorate. As such, increased connectivity causes legislators to prioritize national interests over the interests of their constituencies, behavior that is traditionally seen as an electoral liability. I use data on the rollout of broadband to relate changes in the information environment faced by legislators due to the 2002 redistricting to their behavior. I find that legislators who faced more informationally connected environments post-redistricting voted more in line with their parties, the president, and aligned interest groups. The results are robust to a specification examining within-member changes in the 108th–111th Congresses. Taken together, these results provide strong evidence that a major contributor to the increasing nationalization of politics is the expansion of access to information."
+
+- id: IJPP2014
+  title: "Consumer Demand for Cynical and Negative News Frames"
+  authors: "Marc Trussler and Stuart Soroka"
+  journal: "International Journal of Press/Politics"
+  journal_short: "IJPP"
+  date: 2014-01-01
+  doi: "10.1177/1940161214524832"
+  theme: elections-media
+  why: "People say they want less negative, horse-race news, but in a lab setting they choose it anyway. What respondents say they prefer and what they actually do can differ."
+  abstract: "Commentators regularly lament the proliferation of both negative and/or strategic (\"horse race\") coverage in political news content. The most frequent account for this trend focuses on news norms and/or the priorities of news journalists. Here, we build on recent work arguing for the importance of demand-side, rather than supply-side, explanations of news content. In short, news may be negative and/or strategy-focused because that is the kind of news that people are interested in. We use a lab study to capture participants' news-selection biases, alongside a survey capturing their stated news preferences. Politically interested participants are more likely to select negative stories. Interest is associated with a greater preference for strategic frames as well. And results suggest that behavioral results do not conform to attitudinal ones. That is, regardless of what participants say, they exhibit a preference for negative news content."
+
+- id: PolB2017
+  title: "At the nexus of observational and experimental research: Theory, specification, and analysis of experiments with heterogeneous treatment effects"
+  authors: "Cindy D. Kam and Marc J. Trussler"
+  journal: "Political Behavior"
+  journal_short: "PolB"
+  date: 2017-01-01
+  doi: "10.1007/s11109-016-9379-z"
+  theme: methods
+  why: "When a survey experiment's effect is broken out by subgroups such as party or age, the subgroup comparison is observational and can be confounded. Practical advice for designing and analyzing these tests."
+  abstract: "Experimentalists are increasingly examining heterogeneous treatment effects, in which observed individual-level characteristics are hypothesized to moderate an experimental treatment effect. Such work places researchers at the nexus of experimental and observational approaches. In this paper, we discuss the theoretical and statistical issues that can arise in testing such hypotheses. We note that inclusion of an observed (as opposed to randomly-assigned) moderator introduces the possibility of confounds that are commonplace in observational data analysis but too-easily ignored in experimental data analysis. We simulate several different data generating processes that include heterogeneous treatment effects, and we discuss the implications of various statistical models. We aim to provide researchers who examine heterogeneous treatment effects with background and advice that enable them to identify where common issues may arise and to develop research designs and implement statistical tests that will mitigate them."

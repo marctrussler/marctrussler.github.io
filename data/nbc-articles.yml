@@ -1,0 +1,124 @@
+# Public analysis on nbcnews.com. The Research page ("Public analysis at NBC News") and the
+# home page ("Recent analysis") are built from this file.
+# Fields:
+#   type      analysis | poll   (analysis = election analysis & polling methods; poll = Decision Desk Poll write-ups)
+#   date      YYYY-MM-DD. If the exact day is unknown, use the 1st and set approx: true.
+#   with      co-authors ("" for sole author)
+#   featured  true to show on the home page
+# Dates marked approx: true still need checking against the article (see TODO.md).
+
+- title: "Why Mary Peltola is on track to win in Alaska, even if ranked choice ballots come into play"
+  date: 2026-11-14
+  with: "John Lapinski and Stephen Pettigrew"
+  type: analysis
+  featured: true
+  url: https://www.nbcnews.com/politics/2026-election/mary-peltola-track-win-alaska-even-ranked-choice-ballots-come-play-rcna609299
+
+- title: "Inside the Decision Desk: When will we know Senate and House control?"
+  date: 2026-11-03
+  with: "John Lapinski and Stephen Pettigrew"
+  type: analysis
+  url: https://www.nbcnews.com/politics/2026-election/decision-desk-will-know-senate-house-control-rcna603038
+
+- title: "One poll, multiple outcomes: Why election surveys come with an extra layer of uncertainty"
+  date: 2026-10-18
+  with: ""
+  type: analysis
+  featured: true
+  url: https://www.nbcnews.com/politics/2026-election/one-poll-multiple-outcomes-election-surveys-come-extra-layer-uncertain-rcna603720
+
+- title: "Democrats regain ground on voter registration in key states after steep post-2024 drops"
+  date: 2026-10-02
+  with: "Jane C. Timm"
+  type: analysis
+  url: https://www.nbcnews.com/politics/2026-election/democrats-regain-ground-voter-registration-key-states-rcna599599
+
+- title: "Inside NBC News' polling averages: Democrats enjoy biggest lead yet in the race for Congress"
+  date: 2026-09-01
+  approx: true
+  with: "Ben Kamisar and Stephanie Perry"
+  type: analysis
+  url: https://www.nbcnews.com/politics/2026-election/nbc-news-polling-averages-democrats-enjoy-biggest-lead-yet-race-congre-rcna599378
+
+- title: "Why the Wisconsin primary results didn't match the polls"
+  date: 2026-08-12
+  with: ""
+  type: analysis
+  featured: true
+  url: https://www.nbcnews.com/politics/2026-election/wisconsin-primary-results-polls-match-demographics-undecided-voters-rcna592194
+
+- title: "New poll reveals how Trump's support among young Americans is significantly changing"
+  date: 2026-04-19
+  with: "Stephanie Perry"
+  type: poll
+  featured: true
+  url: https://www.nbcnews.com/politics/donald-trump/new-poll-trump-support-young-americans-significantly-changing-rcna331463
+
+- title: "Poll: Trump's MAGA base is still behind him — but cracks are showing ahead of 2026"
+  date: 2025-12-14
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/politics-news/poll-trumps-maga-base-still-cracks-are-showing-ahead-2026-rcna248722
+
+- title: "Poll: Most are satisfied with their health insurance, but a quarter report denials or delays"
+  date: 2025-12-01
+  approx: true
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/politics-news/poll-are-satisfied-health-insurance-quarter-report-denials-delays-rcna248908
+
+- title: "Poll: Gen Z's gender divide reaches beyond politics and into its views on marriage, children and success"
+  date: 2025-09-08
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/politics-news/poll-gen-zs-gender-divide-reaches-politics-views-marriage-children-suc-rcna229255
+
+- title: "Poll: Most Americans oppose political parties drawing election lines"
+  date: 2025-09-01
+  approx: true
+  with: "John Lapinski and Josh Clinton"
+  type: poll
+  url: https://www.nbcnews.com/politics/politics-news/poll-americans-oppose-political-parties-drawing-election-lines-rcna229257
+
+- title: "Poll: Trump's job ratings stay negative; Americans express strong support for vaccines"
+  date: 2025-09-07
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/trump-administration/poll-trumps-job-ratings-stay-negative-americans-express-strong-support-rcna228110
+
+- title: "Poll: More Americans oppose the U.S. strikes on Iran, as MAGA supporters line up with Trump"
+  date: 2025-06-26
+  with: "John Lapinski"
+  type: poll
+  url: https://www.nbcnews.com/politics/trump-administration/poll-americans-oppose-us-strikes-iran-maga-supporters-line-trump-rcna214993
+
+- title: "Poll: Americans disapprove of Trump's performance as Republicans manage splits over spending plans"
+  date: 2025-06-15
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/trump-administration/poll-americans-disapprove-trumps-performance-republicans-manage-splits-rcna212585
+
+- title: "Poll: Americans vent disappointment with Trump ahead of his 100th day, especially on tariffs"
+  date: 2025-04-27
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/trump-administration/poll-americans-vent-disappointment-trump-ahead-100-day-mark-especially-rcna202656
+
+- title: "Poll: Gen Z's personal finances improving more than older generations, but disagrees with Trump's handling of inflation"
+  date: 2025-04-24
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/economics/poll-gen-z-condemns-trump-inflation-sees-personal-finances-improving-o-rcna202694
+
+- title: "Young voters harbor deep worries about inflation, debt and housing"
+  date: 2024-09-04
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/2024-election/young-voters-harbor-deep-worries-inflation-debt-housing-rcna169421
+
+- title: "Poll: Half of Gen Z voters support Kamala Harris, one-third back Donald Trump"
+  date: 2024-09-01
+  approx: true
+  with: "Stephanie Perry"
+  type: poll
+  url: https://www.nbcnews.com/politics/2024-election/poll-half-gen-z-voters-support-kamala-harris-one-third-back-donald-tru-rcna169025
