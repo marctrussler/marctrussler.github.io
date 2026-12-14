@@ -1,5 +1,5 @@
 ---
-pagetitle: "Résumé · Marc Trussler"
+pagetitle: "Résumé"
 description: "Résumé of Marc Trussler, survey methodologist and election analyst."
 aliases:
   - /resume.html

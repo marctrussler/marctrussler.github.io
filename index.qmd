@@ -1,6 +1,6 @@
 ---
 title: "Marc Trussler"
-pagetitle: "Marc Trussler · Election Data Scientist"
+pagetitle: "Election Data Scientist"
 description: "Senior Election Analyst on the NBC News Decision Desk and Director of Data Science at Penn's Program on Opinion Research and Election Studies."
 aliases:
   - /about/index.html
