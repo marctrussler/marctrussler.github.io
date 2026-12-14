@@ -26,7 +26,7 @@ format:
 ## Positions
 
 - Director of Data Science, Program on Opinion Research and Election Studies, University of Pennsylvania, TODO: start year–present
-- Senior Election Analyst, NBC News Decision Desk, TODO: start year–present
+- Senior Election Analyst, NBC News Decision Desk, 2023–present
 - Postdoctoral Research Fellow, Washington University in St. Louis, 2019–2020
 
 ## Education

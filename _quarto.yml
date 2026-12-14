@@ -10,7 +10,7 @@ project:
 
 website:
   title: "Marc Trussler"
-  description: "Election data scientist. Senior Election Analyst, NBC News Decision Desk. Director of Data Science, Penn Program on Opinion Research and Election Studies."
+  description: "Election data scientist. Director of Data Science, Penn Program on Opinion Research and Election Studies. Senior Election Analyst, NBC News Decision Desk."
   site-url: "https://marctrussler.github.io"
   favicon: images/favicon.png
   image: images/social-preview.png

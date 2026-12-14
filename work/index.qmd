@@ -12,22 +12,6 @@ description: "Election-night modeling, polling methodology, and teaching: what M
 
 ::: {.rows}
 
-::: {.row-item .work-item #nbc-decision-desk}
-::: {.row-meta}
-NBC News
-:::
-
-::: {.row-main}
-### NBC News Decision Desk
-
-<p><span class="label">Problem</span>On election night the network has to call races accurately, often before every vote has been counted.</p>
-
-<p><span class="label">What I do</span>I build election outcome models and help call races on election night. I also consult on survey methodology for NBC News polling, co-write the NBC News Decision Desk Poll powered by SurveyMonkey, and write public explainers on polling uncertainty, primary polling misses, when race results will be known, and ranked-choice tabulation.</p>
-
-[Read the public analysis →](../research/#nbc){.row-links}
-:::
-:::
-
 ::: {.row-item .work-item #partisan-nonresponse}
 ::: {.row-meta}
 2022 · POQ
@@ -73,6 +57,22 @@ Course
 <p><span class="label">What I do</span>I teach a Penn course on how political polls are designed, fielded, weighted and interpreted.</p>
 
 [Course page →](../teaching/PoliPol.html){.row-links}
+:::
+:::
+
+::: {.row-item .work-item #nbc-decision-desk}
+::: {.row-meta}
+NBC News
+:::
+
+::: {.row-main}
+### NBC News Decision Desk
+
+<p><span class="label">Problem</span>On election night the network has to call races accurately, often before every vote has been counted.</p>
+
+<p><span class="label">What I do</span>I build election outcome models and help call races on election night. I also consult on survey methodology for NBC News polling, co-write the NBC News Decision Desk Poll powered by SurveyMonkey, and write public explainers on polling uncertainty, primary polling misses, when race results will be known, and ranked-choice tabulation.</p>
+
+[Read the public analysis →](../research/#nbc){.row-links}
 :::
 :::
 

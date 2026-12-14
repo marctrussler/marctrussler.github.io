@@ -1,7 +1,7 @@
 ---
 title: "Marc Trussler"
 pagetitle: "Election Data Scientist"
-description: "Senior Election Analyst on the NBC News Decision Desk and Director of Data Science at Penn's Program on Opinion Research and Election Studies."
+description: "Director of Data Science at Penn's Program on Opinion Research and Election Studies and Senior Election Analyst on the NBC News Decision Desk."
 aliases:
   - /about/index.html
   - /about.html
@@ -27,7 +27,7 @@ listing:
 ::: {.hero-text}
 <h1>Election Data Scientist</h1>
 
-[I'm the **Senior Election Analyst on the NBC News Decision Desk**, where I build election outcome models, call races on election night, and co-write the NBC News Decision Desk Poll. I'm also the **Director of Data Science at Penn's Program on Opinion Research and Election Studies**, where I teach polling and data science and research why polls miss.]{.lede}
+[I'm the **Director of Data Science at Penn's Program on Opinion Research and Election Studies**, where I teach polling and data science and research why polls miss. I'm also the **Senior Election Analyst on the NBC News Decision Desk**, where I build election outcome models, call races on election night, and co-write the NBC News Decision Desk Poll.]{.lede}
 
 ::: {.hero-links}
 [resume.pdf](cv/trussler-resume.pdf)
@@ -46,6 +46,11 @@ listing:
 
 ::: {.three-up}
 ::: {}
+### Research & teaching
+Data science, statistics and polling courses at Penn. Research published in *POQ*, *Science Advances*, *JOP* and elsewhere.
+:::
+
+::: {}
 ### Polling & survey methods
 Weighting, nonresponse and poll design. Survey methodology consulting for NBC News, and research on why polls miss.
 :::
@@ -54,11 +59,6 @@ Weighting, nonresponse and poll design. Survey methodology consulting for NBC Ne
 ### Election night
 Outcome models and race calls on the NBC News Decision Desk.
 :::
-
-::: {}
-### Research & teaching
-Published in *POQ*, *Science Advances*, *JOP* and elsewhere. Polling and data science courses at Penn.
-:::
 :::
 
 [More on my work →](work/){.section-more}
@@ -66,21 +66,21 @@ Published in *POQ*, *Science Advances*, *JOP* and elsewhere. Polling and data sc
 
 ::: {.section}
 ::: {.section-head}
-<h2 class="section-label">02 / Recent analysis, NBC News</h2>
-[all →](research/#nbc){.section-more}
+<h2 class="section-label">02 / Selected research</h2>
+[all →](research/){.section-more}
 :::
 
-::: {#recent-analysis}
+::: {#selected-research}
 :::
 :::
 
 ::: {.section}
 ::: {.section-head}
-<h2 class="section-label">03 / Selected research</h2>
-[all →](research/){.section-more}
+<h2 class="section-label">03 / Recent analysis, NBC News</h2>
+[all →](research/#nbc){.section-more}
 :::
 
-::: {#selected-research}
+::: {#recent-analysis}
 :::
 :::
 
@@ -90,7 +90,7 @@ Published in *POQ*, *Science Advances*, *JOP* and elsewhere. Polling and data sc
 ::: {.rule}
 :::
 
-I work on polls and elections: how surveys are designed and weighted, why they miss, and how to call races before every vote is counted. At NBC News I build election models and write about polling and elections for a national audience. At Penn I teach data science, statistics and political polling, and I wrote an open online textbook for the inferential statistics course. I have a PhD in political science from Vanderbilt (2019) and was a postdoctoral fellow at Washington University in St. Louis.
+I work on polls and elections: how surveys are designed and weighted, why they miss, and how to call races before every vote is counted. At Penn I teach data science, statistics and political polling, and I wrote an open online textbook for the inferential statistics course. At NBC News I build election models and write about polling and elections for a national audience. I have a PhD in political science from Vanderbilt (2019) and was a postdoctoral fellow at Washington University in St. Louis.
 
 [Research in *POQ*, *Science Advances*, *JOP*, *BJPolS*, *LSQ*, *Political Behavior* and *IJPP*.]{.muted}
 :::

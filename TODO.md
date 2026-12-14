@@ -6,8 +6,7 @@ Placeholders appear on the site as yellow `TODO:` highlights. Before going live,
 
 ## Facts needed ([ASK MARC] items from the brief)
 
-- [ ] **Start years** for both current roles: NBC News Decision Desk and PORES (`cv/index.qmd`, `cv/full-cv.qmd`).
-- [ ] **Which election cycles** you've worked on the Decision Desk (`cv/index.qmd`).
+- [ ] **Start year for PORES** (`cv/index.qmd`, `cv/full-cv.qmd`). NBC is set to 2023. Election cycles are intentionally not named.
 - [ ] **2–3 résumé bullets on PORES work** (`cv/index.qmd`).
 - [ ] **JOP title:** the site and data say "Knock out Blows or the Status Quo?". Claude believes the published title is "Knockout Blows or the Status Quo?". Confirm, then fix it in `data/publications.yml` and `cv/full-cv.qmd`.
 - [ ] **Ongoing nonresponse work:** the Work page ("Partisan nonresponse" card) mentions the Michigan talk as follow-up work, and the résumé describes the paper in progress (≈2M responses, five-firm experiment). OK to show publicly? If not, delete those sentences.

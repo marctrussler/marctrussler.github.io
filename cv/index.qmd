@@ -42,23 +42,23 @@ format:
 
 ## Summary
 
-Survey methodologist and election analyst working across the full polling pipeline: design, weighting, analysis, and explaining results to a national audience. Senior Election Analyst on the NBC News Decision Desk, building election models, helping call races, and co-writing the NBC News Decision Desk Poll. Director of Data Science at Penn's Program on Opinion Research and Election Studies. Research on partisan nonresponse addresses one of the central accuracy problems in modern polling.
+Survey methodologist and election analyst working across the full polling pipeline: design, weighting, analysis, and explaining results to a national audience. Director of Data Science at Penn's Program on Opinion Research and Election Studies. Senior Election Analyst on the NBC News Decision Desk, building election models, helping call races, and co-writing the NBC News Decision Desk Poll. Research on partisan nonresponse addresses one of the central accuracy problems in modern polling.
 
 ## Experience
-
-[**Senior Election Analyst, NBC News Decision Desk**]{.job} [[TODO: start year]{.todo}–present]{.when}
-
-- Build election outcome models and help call races on election night ([TODO: which cycles]{.todo}).
-- Co-author analysis of the NBC News Decision Desk Poll powered by SurveyMonkey: national online polls of 20,000–30,000+ adults per wave, with published write-ups on presidential approval, the economy, health care, foreign policy and Gen Z.
-- Consult on survey methodology for NBC News polling.
-- Write public explainers on polling uncertainty and turnout, primary polling misses, ballot-counting timelines, and ranked-choice tabulation.
-- Analyzed voter-file registration trends in seven battleground states for 2026 coverage, and contributed to NBC News polling averages.
 
 [**Director of Data Science, Program on Opinion Research and Election Studies (PORES), University of Pennsylvania**]{.job} [[TODO: start year]{.todo}–present]{.when}
 
 - [TODO: 2–3 bullets on PORES work]{.todo}
 - Teach Political Polling, Intro to Data Science and Intro to Inferential Statistics in Penn's Survey Research & Data Analytics minor.
 - Wrote an open online statistics textbook for the inferential statistics course.
+
+[**Senior Election Analyst, NBC News Decision Desk**]{.job} [2023–present]{.when}
+
+- Build election outcome models and help call races on election night.
+- Co-author analysis of the NBC News Decision Desk Poll powered by SurveyMonkey: national online polls of 20,000–30,000+ adults per wave, with published write-ups on presidential approval, the economy, health care, foreign policy and Gen Z.
+- Consult on survey methodology for NBC News polling.
+- Write public explainers on polling uncertainty and turnout, primary polling misses, ballot-counting timelines, and ranked-choice tabulation.
+- Analyzed voter-file registration trends in seven battleground states for 2026 coverage, and contributed to NBC News polling averages.
 
 [**Postdoctoral Research Fellow, Washington University in St. Louis**]{.job} [2019–2020]{.when}
 
